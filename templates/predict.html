@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Predict Rainfall</title></head>
+<body>
+  <h2>Enter Weather Data</h2>
+  <form method="POST">
+    <input type="number" name="temperature" step="0.1" placeholder="Temperature" required><br>
+    <input type="number" name="humidity" step="0.1" placeholder="Humidity" required><br>
+    <input type="number" name="wind" step="0.1" placeholder="Wind Speed" required><br>
+    <input type="number" name="pressure" step="0.1" placeholder="Pressure" required><br>
+    <button type="submit">Predict</button>
+  </form>
+
+  {% if result %}
+    <h3>{{ result }}</h3>
+  {% endif %}
+</body>
+</html>
